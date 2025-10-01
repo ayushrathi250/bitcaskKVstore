@@ -3,13 +3,13 @@
 A lightweight, high-performance key-value store inspired by [Bitcask](https://riak.com/assets/bitcask-intro.pdf).
 Built for simplicity, speed, and durability—perfect for learning system design, experimenting with storage engines, or using as a fast KV store in your projects.
 
-### Implementation
+<!-- ### Implementation
 
-![Header](https://github.com/himakhaitan/logkv-store/blob/main/resources/header.png)
+![Header](https://github.com/himakhaitan/logkv-store/blob/main/resources/header.png) -->
 
-Read the full write-up: [Building a Bitcask Inspired KV Store: Append-Only Logs Meet In-Memory Hash Indexes](https://himakhaitan.substack.com/p/building-a-bitcask-inspired-kv-store)
+<!-- Read the full write-up: [Building a Bitcask Inspired KV Store: Append-Only Logs Meet In-Memory Hash Indexes](https://himakhaitan.substack.com/p/building-a-bitcask-inspired-kv-store) -->
 
-Reference: `https://himakhaitan.substack.com/p/building-a-bitcask-inspired-kv-store`
+<!-- Reference: `https://himakhaitan.substack.com/p/building-a-bitcask-inspired-kv-store` -->
 
 The design prioritizes simplicity and correctness for educational clarity; production deployments would add compaction/merge, checksums, file rotation thresholds, and crash-consistency hardening.
 
@@ -23,8 +23,8 @@ The design prioritizes simplicity and correctness for educational clarity; produ
 ### Clone
 
 ```bash
-git clone https://github.com/himakhaitan/logkv-store.git
-cd logkv-store
+git clone https://github.com/ayushrathi250/bitcaskKVstore.git
+cd bitcaskKVstore
 ```
 
 ### Build
@@ -67,11 +67,11 @@ Note: This README intentionally omits specific CLI commands and API route detail
 - Entire KeyDir must fit in memory.
 - Basic HTTP surface; minimal validation.
 
-## Contributing
+<!-- ## Contributing
 
-Issues and PRs are welcome. Keep changes focused and well-documented. Favor clarity over cleverness.
+Issues and PRs are welcome. Keep changes focused and well-documented. Favor clarity over cleverness. -->
 
-## Feature Ideas You Can Add Next
+<!-- ## Feature Ideas You Can Add Next
 
 - Compaction/merge job: coalesce latest values, drop tombstones, rewrite segments.
 - Active segment rotation based on size/time thresholds.
@@ -97,4 +97,4 @@ This project draws inspiration from the Bitcask storage model. See the original 
 ## Explore More
 
 Find more of my work, posts, and links here: [`https://linktr.ee/hima_khaitan`](https://linktr.ee/hima_khaitan)
-
+ -->
